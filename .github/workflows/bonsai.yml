@@ -13,6 +13,6 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
-      - uses: StevenBtw/gitbonsai@v1
+      - uses: StevenBtw/gitbonsai@main
         with:
           github_token: ${{ secrets.GITHUB_TOKEN }}

@@ -2,75 +2,78 @@
   <img src="./assets/hero.png" width="100%" alt="Gaurav Singh" />
 </p>
 
-<h2 align="center">Gaurav Singh</h2>
-
 <p align="center">
-  <code>Backend Systems</code> &nbsp;·&nbsp; <code>Hybrid RAG &amp; Evaluation</code> &nbsp;·&nbsp; <code>Self-Healing AI Agents</code>
+  <img src="./assets/header.svg" width="100%" alt="Gaurav Singh — Backend Systems, Hybrid RAG & Self-Healing AI Agents" />
 </p>
 
 <p align="center">
   <a href="https://sgarryy.github.io/portfolio/" target="_blank">
-    <img src="https://img.shields.io/badge/PORTFOLIO-LIVE-161b22?style=flat-square&logo=vercel&logoColor=e6edf3" height="26" />
+    <img src="https://img.shields.io/badge/PORTFOLIO-161b22?style=for-the-badge&logo=vercel&logoColor=f0f6fc" height="32" />
   </a>
-  &nbsp;
+  &nbsp;&nbsp;
   <a href="https://www.linkedin.com/in/gauravsingh-ai" target="_blank">
-    <img src="https://img.shields.io/badge/LINKEDIN-CONNECT-161b22?style=flat-square&logo=linkedin&logoColor=e6edf3" height="26" />
+    <img src="https://img.shields.io/badge/LINKEDIN-161b22?style=for-the-badge&logo=linkedin&logoColor=f0f6fc" height="32" />
   </a>
-  &nbsp;
+  &nbsp;&nbsp;
   <a href="mailto:singh.gaurav.mlops@gmail.com">
-    <img src="https://img.shields.io/badge/EMAIL-CONTACT-161b22?style=flat-square&logo=gmail&logoColor=e6edf3" height="26" />
+    <img src="https://img.shields.io/badge/EMAIL-161b22?style=for-the-badge&logo=gmail&logoColor=f0f6fc" height="32" />
   </a>
 </p>
 
----
-
-<img align="right" width="420" src="https://github-fish-tank.vercel.app/api?username=SGarryy&bg=0d1117" alt="GitHub Fish Tank" />
-
-### Overview
-
-AI & Backend Engineer building grounded retrieval engines, self-healing SQL workflows, and automated media synthesis pipelines.
-
-- **Retrieval & Eval:** Hybrid dense + `BM25` search with Cross-Encoder reranking and low-confidence refusal
-- **Agentic Guardrails:** `LangGraph` self-repair loops enforced by `sqlglot` AST read-only validation
-- **Certifications:** 3x Oracle Cloud Infrastructure (OCI) Professional *(2025)*
-
-<br clear="right" />
+<br/>
 
 ---
 
-### Core Architecture Focus
+### Core Architecture
 
-| Hybrid Retrieval & Eval | Self-Healing Agentic Workflows | Automated Media & Compute Pipelines |
-| :--- | :--- | :--- |
-| Dense vector + `BM25` keyword fusion via Reciprocal Rank Fusion (RRF), Cross-Encoder reranking, and low-confidence hallucination refusal. | `LangGraph` self-correction loops with multi-provider LLM failover and `sqlglot` AST read-only SQL guardrails. | Multi-agent documentary synthesis, programmatic `Remotion` / `Three.js` scene rendering, and local TTS orchestration. |
+- **Hybrid Retrieval & Evaluation** — Dense vector search fused with `BM25` exact keyword matching via Reciprocal Rank Fusion (RRF), Cross-Encoder reranking, and low-confidence hallucination refusal.
+- **Self-Healing Agentic Workflows** — `LangGraph` error-recovery loops with multi-provider LLM failover and `sqlglot` AST read-only SQL guardrails.
+- **Automated Media & Compute Pipelines** — Multi-agent documentary synthesis, programmatic `Remotion` and `Three.js` scene rendering, and local TTS orchestration.
+
+<br/>
 
 ---
 
 ### Selected Systems
 
-| System | Engineering Overview | Stack |
-| :--- | :--- | :--- |
-| **[hybrid-rag-eval](https://github.com/SGarryy/hybrid-rag-eval)** | Retrieval and evaluation pipeline fusing `ChromaDB` embeddings with `BM25` exact matching, Cross-Encoder reranking, and automated `pytest` security & accuracy benchmarks. | `Python` `FastAPI` `ChromaDB` `Sentence-Transformers` `Pytest` |
-| **[sql-copilot](https://github.com/SGarryy/sql-copilot)** | Self-healing Text-to-SQL engine using `LangGraph` to diagnose and repair invalid `MySQL` queries, enforced by `sqlglot` AST read-only validation and JWT authentication. | `Python` `FastAPI` `MySQL` `LangGraph` `SQLGlot` `JWT` |
+#### ▸ [hybrid-rag-eval](https://github.com/SGarryy/hybrid-rag-eval)
+Retrieval and evaluation engine fusing `ChromaDB` embeddings with `BM25` keyword search, Cross-Encoder reranking, and automated `pytest` accuracy and security benchmarks.  
+`Python` · `FastAPI` · `ChromaDB` · `Sentence-Transformers` · `Pytest`
+
+<br/>
+
+#### ▸ [sql-copilot](https://github.com/SGarryy/sql-copilot)
+Self-healing Text-to-SQL web application using `LangGraph` to diagnose and repair failed `MySQL` queries, enforced by `sqlglot` AST read-only validation and JWT authentication.  
+`Python` · `FastAPI` · `MySQL` · `LangGraph` · `SQLGlot` · `JWT`
+
+<br/>
 
 ---
 
 ### Stack & Credentials
 
 <p>
-  <img src="https://img.shields.io/badge/Python-161b22?style=flat-square&logo=python&logoColor=e6edf3" height="25" />
-  <img src="https://img.shields.io/badge/FastAPI-161b22?style=flat-square&logo=fastapi&logoColor=e6edf3" height="25" />
-  <img src="https://img.shields.io/badge/LangGraph-161b22?style=flat-square&logo=langchain&logoColor=e6edf3" height="25" />
-  <img src="https://img.shields.io/badge/ChromaDB-161b22?style=flat-square&logo=databricks&logoColor=e6edf3" height="25" />
-  <img src="https://img.shields.io/badge/MySQL-161b22?style=flat-square&logo=mysql&logoColor=e6edf3" height="25" />
-  <img src="https://img.shields.io/badge/Scikit--Learn-161b22?style=flat-square&logo=scikitlearn&logoColor=e6edf3" height="25" />
-  <img src="https://img.shields.io/badge/Pandas-161b22?style=flat-square&logo=pandas&logoColor=e6edf3" height="25" />
-  <img src="https://img.shields.io/badge/NumPy-161b22?style=flat-square&logo=numpy&logoColor=e6edf3" height="25" />
-  <img src="https://img.shields.io/badge/Pytest-161b22?style=flat-square&logo=pytest&logoColor=e6edf3" height="25" />
-  <img src="https://img.shields.io/badge/Git-161b22?style=flat-square&logo=git&logoColor=e6edf3" height="25" />
-  <img src="https://img.shields.io/badge/Oracle%20Cloud%20(OCI)-161b22?style=flat-square&logo=oracle&logoColor=e6edf3" height="25" />
+  <img src="https://img.shields.io/badge/PYTHON-161b22?style=for-the-badge&logo=python&logoColor=f0f6fc" height="28" />
+  <img src="https://img.shields.io/badge/FASTAPI-161b22?style=for-the-badge&logo=fastapi&logoColor=f0f6fc" height="28" />
+  <img src="https://img.shields.io/badge/LANGGRAPH-161b22?style=for-the-badge&logo=langchain&logoColor=f0f6fc" height="28" />
+  <img src="https://img.shields.io/badge/CHROMADB-161b22?style=for-the-badge&logo=databricks&logoColor=f0f6fc" height="28" />
+  <img src="https://img.shields.io/badge/MYSQL-161b22?style=for-the-badge&logo=mysql&logoColor=f0f6fc" height="28" />
+  <img src="https://img.shields.io/badge/SCIKIT--LEARN-161b22?style=for-the-badge&logo=scikitlearn&logoColor=f0f6fc" height="28" />
+  <img src="https://img.shields.io/badge/PANDAS-161b22?style=for-the-badge&logo=pandas&logoColor=f0f6fc" height="28" />
+  <img src="https://img.shields.io/badge/NUMPY-161b22?style=for-the-badge&logo=numpy&logoColor=f0f6fc" height="28" />
+  <img src="https://img.shields.io/badge/PYTEST-161b22?style=for-the-badge&logo=pytest&logoColor=f0f6fc" height="28" />
+  <img src="https://img.shields.io/badge/GIT-161b22?style=for-the-badge&logo=git&logoColor=f0f6fc" height="28" />
+  <img src="https://img.shields.io/badge/ORACLE%20CLOUD-161b22?style=for-the-badge&logo=oracle&logoColor=f0f6fc" height="28" />
 </p>
 
 - **Oracle Cloud Infrastructure (OCI)** — AI Vector Search Certified Professional *(2025)*
 - **Oracle Cloud Infrastructure (OCI)** — Generative AI Certified Professional *(2025)*
 - **Oracle Cloud Infrastructure (OCI)** — Certified Data Science Professional *(2025)*
+
+<br/>
+
+---
+
+<p align="center">
+  <img src="./assets/fish-tank.svg" width="100%" alt="GitHub Fish Tank" />
+</p>

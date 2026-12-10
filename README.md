@@ -26,7 +26,7 @@
 
 ### 👨‍💻 ABOUT ME
 
-BCA (Artificial Intelligence & Data Science) student at **Graphic Era Hill University** (`2025–2028`, CGPA `8.86/10`), focused on building reliable Python backend APIs, hybrid Retrieval-Augmented Generation (RAG) pipelines, and self-healing agentic workflows.
+AI & Backend Engineer focused on building reliable Python APIs, hybrid Retrieval-Augmented Generation (RAG) pipelines, and self-healing agentic workflows.
 
 - 🔭 **Working on:** Hybrid RAG evaluation & self-healing Text-to-SQL agents
 - ⚡ **Core Stack:** Python, FastAPI, LangGraph, ChromaDB, MySQL
@@ -41,7 +41,7 @@ BCA (Artificial Intelligence & Data Science) student at **Graphic Era Hill Unive
 
 | GenAI & Retrieval | Backend & Databases | Data & ML | Languages & Tools |
 | :---: | :---: | :---: | :---: |
-| `LangGraph` `ChromaDB`<br/>`Hugging Face` `BM25` | <img src="https://skillicons.dev/icons?i=fastapi,mysql" /><br/>`REST APIs` `JWT` | <img src="https://skillicons.dev/icons?i=sklearn,pandas,numpy" /> | <img src="https://skillicons.dev/icons?i=python,c,git,github,vscode" /><br/>`Oracle Cloud (OCI)` |
+| `LangGraph` `ChromaDB`<br/>`Hugging Face` `BM25` | <img src="https://skillicons.dev/icons?i=fastapi,mysql" /><br/>`REST APIs` `JWT` | <img src="https://skillicons.dev/icons?i=sklearn" /><br/>`Pandas` `NumPy` | <img src="https://skillicons.dev/icons?i=python,c,git,github,vscode" /><br/>`Oracle Cloud (OCI)` |
 
 ---
 

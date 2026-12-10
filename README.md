@@ -24,14 +24,17 @@
 
 ---
 
-<p align="center">
-  <img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=SGarryy&theme=github_dark" width="100%" alt="GitHub Profile Summary" />
-</p>
+<img align="right" width="420" src="https://github-fish-tank.vercel.app/api?username=SGarryy&bg=0d1117" alt="GitHub Fish Tank" />
 
-<p align="center">
-  <img src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=SGarryy&theme=github_dark" width="49%" alt="Repos per Language" />
-  <img src="https://github-profile-summary-cards.vercel.app/api/cards/productive-time?username=SGarryy&theme=github_dark&utcOffset=5.5" width="49%" alt="Productive Time" />
-</p>
+### Overview
+
+AI & Backend Engineer building grounded retrieval engines, self-healing SQL workflows, and automated media synthesis pipelines.
+
+- **Retrieval & Eval:** Hybrid dense + `BM25` search with Cross-Encoder reranking and low-confidence refusal
+- **Agentic Guardrails:** `LangGraph` self-repair loops enforced by `sqlglot` AST read-only validation
+- **Certifications:** 3x Oracle Cloud Infrastructure (OCI) Professional *(2025)*
+
+<br clear="right" />
 
 ---
 
@@ -71,13 +74,3 @@
 - **Oracle Cloud Infrastructure (OCI)** — AI Vector Search Certified Professional *(2025)*
 - **Oracle Cloud Infrastructure (OCI)** — Generative AI Certified Professional *(2025)*
 - **Oracle Cloud Infrastructure (OCI)** — Certified Data Science Professional *(2025)*
-
----
-
-<p align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="./profile-3d-contrib/profile-night-rainbow.svg" />
-    <source media="(prefers-color-scheme: light)" srcset="./profile-3d-contrib/profile-gitblock.svg" />
-    <img src="./profile-3d-contrib/profile-night-rainbow.svg" width="100%" alt="3D Contribution Skyline" />
-  </picture>
-</p>

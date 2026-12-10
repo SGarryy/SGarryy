@@ -12,10 +12,56 @@ jobs:
   build:
     runs-on: ubuntu-latest
     steps:
-      - uses: actions/checkout@v4
-      - uses: hadoyyo/GitHub-Fish-Tank@main
+      - name: Checkout profile repo
+        uses: actions/checkout@v4
+
+      - name: Checkout GitHub-Fish-Tank generator
+        uses: actions/checkout@v4
         with:
-          github_token: ${{ secrets.GITHUB_TOKEN }}
-          username: SGarryy
-          output_path: assets/fish-tank.svg
-          theme: dark
+          repository: hadoyyo/GitHub-Fish-Tank
+          path: .fishtank-gen
+
+      - name: Setup Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+
+      - name: Setup Node
+        uses: actions/setup-node@v4
+        with:
+          node-version: "20"
+
+      - name: Generate Fish Tank SVG
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          GITHUB_USERNAME: SGarryy
+          USERNAME: SGarryy
+        run: |
+          cd .fishtank-gen
+          ls -la
+          if [ -f "requirements.txt" ]; then pip install -r requirements.txt; fi
+          if [ -f "package.json" ]; then npm install; fi
+          if [ -f "generate.py" ]; then python generate.py; fi
+          if [ -f "main.py" ]; then python main.py; fi
+          if [ -f "index.js" ]; then node index.js; fi
+          if [ -f "generate.js" ]; then node generate.js; fi
+          find . -maxdepth 3 -name "*.svg"
+          cd ..
+          mkdir -p assets
+          SVG_FILE=$(find .fishtank-gen -maxdepth 3 -name "*.svg" | head -n 1)
+          if [ -n "$SVG_FILE" ]; then
+            cp "$SVG_FILE" assets/fish-tank.svg
+          else
+            echo "No SVG generated — check .fishtank-gen files above"
+            exit 1
+          fi
+          rm -rf .fishtank-gen
+
+      - name: Commit & Push Fish Tank SVG
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add assets/fish-tank.svg
+          git diff --staged --quiet || git commit -m "Update GitHub Fish Tank SVG"
+          git push

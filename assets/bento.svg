@@ -1,0 +1,71 @@
+﻿<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="450" viewBox="0 0 1000 450">
+  <defs>
+    <style>
+      .bg { fill: #0d1117; }
+      .card { fill: #161b22; stroke: #30363d; stroke-width: 1.2; }
+      .pill { fill: #0d1117; stroke: #30363d; stroke-width: 1; }
+      .eyebrow { fill: #8b949e; font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; font-size: 12px; font-weight: 600; letter-spacing: 1.4px; }
+      .title { fill: #f0f6fc; font-family: -apple-system, BlinkMacSystemFont, Segoe UI, Helvetica, Arial, sans-serif; font-size: 18px; font-weight: 600; }
+      .sub { fill: #8b949e; font-family: -apple-system, BlinkMacSystemFont, Segoe UI, Helvetica, Arial, sans-serif; font-size: 14px; }
+      .tag { fill: #c9d1d9; font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; font-size: 12px; }
+      .accent { fill: #58a6ff; font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; font-size: 13px; font-weight: 600; }
+    </style>
+  </defs>
+
+  <rect width="1000" height="450" class="bg"/>
+
+  <!-- Top Row: 3 Core Architecture Cards -->
+  <rect x="0" y="0" width="320" height="205" rx="10" class="card"/>
+  <text x="22" y="34" class="eyebrow">01 / RETRIEVAL &amp; EVAL</text>
+  <text x="22" y="64" class="title">Hybrid RAG Engine</text>
+  <text x="22" y="92" class="sub">ChromaDB dense embeddings fused</text>
+  <text x="22" y="113" class="sub">with BM25 via Reciprocal Rank Fusion,</text>
+  <text x="22" y="134" class="sub">Cross-Encoder reranking, and refusal.</text>
+  <rect x="22" y="160" width="66" height="24" rx="5" class="pill"/><text x="33" y="176" class="tag">BM25</text>
+  <rect x="96" y="160" width="90" height="24" rx="5" class="pill"/><text x="107" y="176" class="tag">ChromaDB</text>
+  <rect x="194" y="160" width="76" height="24" rx="5" class="pill"/><text x="206" y="176" class="tag">Pytest</text>
+
+  <rect x="340" y="0" width="320" height="205" rx="10" class="card"/>
+  <text x="362" y="34" class="eyebrow">02 / AGENTIC WORKFLOWS</text>
+  <text x="362" y="64" class="title">Self-Healing SQL Agents</text>
+  <text x="362" y="92" class="sub">LangGraph error-repair loops with</text>
+  <text x="362" y="113" class="sub">multi-provider LLM failover and</text>
+  <text x="362" y="134" class="sub">sqlglot AST read-only validation.</text>
+  <rect x="362" y="160" width="92" height="24" rx="5" class="pill"/><text x="373" y="176" class="tag">LangGraph</text>
+  <rect x="462" y="160" width="78" height="24" rx="5" class="pill"/><text x="473" y="176" class="tag">SQLGlot</text>
+  <rect x="548" y="160" width="66" height="24" rx="5" class="pill"/><text x="560" y="176" class="tag">MySQL</text>
+
+  <rect x="680" y="0" width="320" height="205" rx="10" class="card"/>
+  <text x="702" y="34" class="eyebrow">03 / COMPUTE PIPELINES</text>
+  <text x="702" y="64" class="title">Automated Media Synthesis</text>
+  <text x="702" y="92" class="sub">Multi-agent documentary orchestration,</text>
+  <text x="702" y="113" class="sub">programmatic Remotion &amp; Three.js</text>
+  <text x="702" y="134" class="sub">scene rendering, and local TTS.</text>
+  <rect x="702" y="160" width="84" height="24" rx="5" class="pill"/><text x="713" y="176" class="tag">Remotion</text>
+  <rect x="794" y="160" width="84" height="24" rx="5" class="pill"/><text x="805" y="176" class="tag">Three.js</text>
+  <rect x="886" y="160" width="76" height="24" rx="5" class="pill"/><text x="897" y="176" class="tag">FastAPI</text>
+
+  <!-- Bottom Row: 2 Selected Systems Cards -->
+  <rect x="0" y="225" width="490" height="225" rx="10" class="card"/>
+  <text x="24" y="260" class="accent">SGarryy / hybrid-rag-eval  ↗</text>
+  <text x="24" y="292" class="title">Hybrid Retrieval &amp; Evaluation Pipeline</text>
+  <text x="24" y="322" class="sub">Combines dense vector similarity with BM25 lexical scoring via RRF,</text>
+  <text x="24" y="344" class="sub">refines candidates with Cross-Encoder reranking, and enforces</text>
+  <text x="24" y="366" class="sub">low-confidence refusal backed by automated pytest security suites.</text>
+  <rect x="24" y="394" width="74" height="26" rx="5" class="pill"/><text x="36" y="411" class="tag">Python</text>
+  <rect x="106" y="394" width="82" height="26" rx="5" class="pill"/><text x="118" y="411" class="tag">FastAPI</text>
+  <rect x="196" y="394" width="90" height="26" rx="5" class="pill"/><text x="208" y="411" class="tag">ChromaDB</text>
+  <rect x="294" y="394" width="166" height="26" rx="5" class="pill"/><text x="306" y="411" class="tag">Sentence-Transformers</text>
+
+  <rect x="510" y="225" width="490" height="225" rx="10" class="card"/>
+  <text x="534" y="260" class="accent">SGarryy / sql-copilot  ↗</text>
+  <text x="534" y="292" class="title">Self-Healing Text-to-SQL Engine</text>
+  <text x="534" y="322" class="sub">Stateful LangGraph agent that diagnoses and repairs failing MySQL</text>
+  <text x="534" y="344" class="sub">queries at runtime, locked down by sqlglot AST read-only query</text>
+  <text x="534" y="366" class="sub">guardrails, JWT authentication, and multi-LLM provider failover.</text>
+  <rect x="534" y="394" width="74" height="26" rx="5" class="pill"/><text x="546" y="411" class="tag">Python</text>
+  <rect x="616" y="394" width="82" height="26" rx="5" class="pill"/><text x="628" y="411" class="tag">FastAPI</text>
+  <rect x="706" y="394" width="92" height="26" rx="5" class="pill"/><text x="718" y="411" class="tag">LangGraph</text>
+  <rect x="806" y="394" width="78" height="26" rx="5" class="pill"/><text x="818" y="411" class="tag">SQLGlot</text>
+  <rect x="892" y="394" width="66" height="26" rx="5" class="pill"/><text x="904" y="411" class="tag">MySQL</text>
+</svg>

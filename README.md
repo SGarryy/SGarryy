@@ -19,9 +19,9 @@
 ---
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="./bonsai/dark.svg" />
-  <source media="(prefers-color-scheme: light)" srcset="./bonsai/light.svg" />
-  <img align="right" width="215" src="./bonsai/dark.svg" alt="GitBonsai" />
+  <source media="(prefers-color-scheme: dark)" srcset="./bonsai/bonsai-dark.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="./bonsai/bonsai-light.svg" />
+  <img align="right" width="215" src="./bonsai/bonsai-dark.svg" alt="GitBonsai" />
 </picture>
 
 ### 👨‍💻 ABOUT ME
